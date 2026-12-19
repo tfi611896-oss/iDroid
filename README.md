@@ -1,4 +1,4 @@
-<p align="center">
+14<p align="center">
   <img src="assets/idroid-logo.svg" alt="iDroid" width="96" height="96">
 </p>
 
